@@ -1,34 +1,40 @@
 # Mistaken for Juror No. 6 — Dale Acquitted
 
 [![make.fun bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
-[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/akdeaso/late-excuse-one-line/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
-[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/akdeaso/late-excuse-one-line/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
+[![make.fun rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/akdeaso/late-excuse-one-line/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
+[![make.fun reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/akdeaso/late-excuse-one-line/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64).
+This is an entry for the [make.fun bounty](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
+asking for the funniest one-line excuse for being late. The entire
+submission is the sentence below, written by `main.py` to
+`entry.txt` inside the output directory.
 
 > Sorry I'm late — the courthouse mistook me for Juror No. 6, and I couldn't leave until we'd acquitted Dale of stealing his own boat.
 
 ## Why this line works
 
-It is a wrong-role confession, not a generic delay. One exact seat
-(Juror No. 6) and one exact defendant (Dale) make it specific, and
-the sharp turn is the verdict itself: a man acquitted of stealing
-his own boat. Delivered deadpan, in one breath, with no explanation.
+The speaker confesses to the wrong role entirely: not a defendant,
+not a witness, but a juror, the one person in the building who is
+forbidden to leave. The specifics do the heavy lifting — a numbered
+seat, Juror No. 6, and a named stranger, Dale, make the story feel
+remembered rather than invented. Then the verdict turns the screw:
+Dale was acquitted of stealing his own boat, a crime that collapses
+the moment you think about it, which quietly justifies why the jury
+took so long. Civic duty, mistaken identity, and a logical
+impossibility land in one breath, and the apology still arrives
+first, exactly where a late excuse needs it.
 
-## How it runs
+## Running it
 
-`main.py` uses only the Python standard library. It validates the
-line (non-empty, one line, no control or line-separator characters,
-written file between 1 and 200 characters), writes it plus a single
-trailing newline to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to
-`/output/entry.txt`), then reads the file back and checks it matches
-exactly before exiting.
-
-```bash
+```sh
 MAKEFUN_OUTPUT_DIR=/tmp/late-excuse-out python3 main.py
 cat /tmp/late-excuse-out/entry.txt
 ```
 
+Without `MAKEFUN_OUTPUT_DIR`, the script writes to `/output/entry.txt`.
+It validates the line before writing and reads the file back to
+confirm an exact match, exiting non-zero on any mismatch.
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see `LICENSE`.
